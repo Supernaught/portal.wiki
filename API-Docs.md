@@ -8,7 +8,7 @@ Users
 			"first_name": "Davy",
 			"last_name": "Davy",
 			"age": 23,
-			"email": davy@davy.com,
+			"email": "davy@davy.com",
 			"mobile": 81232112321,
 			"position": "Dev",
 			"date_started": "2016-12-30"
