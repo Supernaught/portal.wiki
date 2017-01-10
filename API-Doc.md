@@ -24,7 +24,7 @@
 ### GET api/user/:id
 ```
 {
-	"id": 0,
+	"_id": 0,
 	"first_name": "Davy",
 	"last_name": "Davy",
 	"age": 23,
