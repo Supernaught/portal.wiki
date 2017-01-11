@@ -6,9 +6,10 @@
 {
 	"users": [
 		{
-			"_id": 0,
+			"_id": 1923812739812,
 			"first_name": "Davy",
 			"last_name": "Davy",
+                        "username": "davyb",
 			"age": 23,
 			"email": "davy@davy.com",
 			"mobile": 81232112321,
@@ -24,9 +25,10 @@
 ### GET api/user/:id
 ```
 {
-	"_id": 0,
+	"_id": 1923812739812,
 	"first_name": "Davy",
 	"last_name": "Davy",
+        "username": "davyb",
 	"age": 23,
 	"email": "davy@davy.com",
 	"mobile": 81232112321,
