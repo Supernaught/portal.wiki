@@ -22,7 +22,7 @@
 }
 ```
 
-### GET api/user/:id
+### GET api/users/:id
 ```
 {
 	"_id": 1923812739812,
@@ -38,3 +38,15 @@
 	"birthdate": "2016-01-30",
 }
 ```
+
+### POST api/users
+
+Create a new user
+
+### PUT api/users/:id
+
+Edit a user
+
+### DELETE api/users/:id
+
+Delete a user
