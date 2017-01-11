@@ -41,12 +41,12 @@
 
 ### POST api/users
 
-Create a new user
+Create a new user. Returns created user.
 
 ### PUT api/users/:id
 
-Edit a user
+Edit a user. Returns updated user.
 
 ### DELETE api/users/:id
 
-Delete a user
+Delete a user. Returns deleted user.
