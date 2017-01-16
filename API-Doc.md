@@ -153,6 +153,8 @@ Create new attendance for user
 
 Edit single attendance of user by attendance ID. Returns edited attendance.
 
+Include the current `clock_in` and `clock_out` fields in the request. They will be set to `null` if not included.
+
 ### DELETE api/users/:username/attendance/:attendanceid
 
-Delete single attendance by attendance ID. Returns deleted attendance object.
+Delete single attendance by attendance ID. Returns updated user.
