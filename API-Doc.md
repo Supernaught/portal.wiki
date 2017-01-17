@@ -4,7 +4,7 @@
 
 ```json
 {
-  users: [
+  "users": [
     {
       "_id": "58784578e1cccd0927224097",
       "first_name": "Alfonz",
